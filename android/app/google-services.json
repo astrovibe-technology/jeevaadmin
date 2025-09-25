@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "375925300964",
+    "project_id": "jeeva-finance",
+    "storage_bucket": "jeeva-finance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375925300964:android:8aebc12d948ea1e39d96f1",
+        "android_client_info": {
+          "package_name": "com.jeeva.finance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmStkjfB5Qhl5U8jmVl-qL-1k4Ot63Bk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
